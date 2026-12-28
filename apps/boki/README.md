@@ -1,6 +1,6 @@
 # 牛丼老师簿记 · 隐私政策与技术支持
 
-更新于 2026 年 12 月 26 日。适用于 iPhone 版「牛丼老师工业簿记」和「牛丼老师商业簿记」。
+更新于 2026 年 12 月 28 日。适用于 iPhone 版「牛丼老师工业簿记」和「牛丼老师商业簿记」。
 
 [中文](#隐私政策) ・ [日本語](#プライバシーポリシーとサポート) ・ [English](#privacy-policy-and-support)
 
@@ -19,8 +19,10 @@
 ## 购买和恢复
 
 - 第 1 到第 3 课和名词表免费。后面的课和模拟考一次买断，一直能用。不是订阅，不会自动扣钱。价格以 App Store 显示的为准。
-- 两个 App 分开卖，买了工业不包含商业，反过来也一样。
-- 换了手机或者重装以后，用当时付款的 Apple 账户登录，打开「我的」里的「解锁全部内容」，点「恢复购买」。
+- **限时免费**：2027 年 1 月 15 日为止，打开 App 点一下「免费领取」，全部内容就解锁，领过的以后一直能用。1 月 16 日起恢复收费。
+- 两个 App 分开领、分开买，工业不包含商业，反过来也一样。
+- **请牛丼老师吃牛丼**：在「我的」里，是自愿的打赏，付一次算一次，不会多解锁什么。
+- 换了手机或者重装以后，用当时领取或付款的 Apple 账户登录，打开任意一课锁着的课，点「解锁」，再点「恢复购买」。
 - 有兑换码的话：在购买页最下面点「兑换码」，输进去就解锁，一个 Apple 账户对同一种码只能用一次。
 - 退款由 Apple 受理：[reportaproblem.apple.com](https://reportaproblem.apple.com/)。
 
@@ -46,7 +48,7 @@ App 由个人制作，和日本商工会议所没有关系。内容认真核对�
 
 **個人情報は収集しません。** 会員登録、広告、アクセス解析はありません。学習の記録、お気に入り、メモ、試験日は端末の中だけに保存され、開発者には送信されません。通知は「毎日のリマインド」をオンにしたときだけ、端末の中で行います。お支払いは Apple が処理し、開発者がカード情報や Apple アカウントを見ることはありません。記録は「我的」画面の「清空学习记录」、またはアプリの削除で消えます。
 
-第1〜3課と用語集は無料です。それ以降の課と模擬試験は買い切りで、自動更新はありません。機種変更後は、購入時の Apple アカウントで「恢复购买」を押すと復元できます。工業簿記と商業簿記は別のアプリで、購入も別々です。商業簿記は 2027 年 4 月 1 日施行の出題区分に沿っています。
+第1〜3課と用語集は無料です。それ以降の課と模擬試験は買い切りで、自動更新はありません。2027年1月15日までは期間限定で無料です。アプリ内の「免费领取」を押すと、期間が終わった後もそのまま使えます。「请牛丼老师吃牛丼」は任意のチップで、機能は変わりません。機種変更後は、購入時の Apple アカウントで「恢复购买」を押すと復元できます。工業簿記と商業簿記は別のアプリで、購入も別々です。商業簿記は 2027 年 4 月 1 日施行の出題区分に沿っています。
 
 本アプリは個人が制作したもので、日本商工会議所とは関係ありません。お問い合わせ：[jirok1387@gmail.com](mailto:jirok1387@gmail.com)
 
@@ -58,6 +60,6 @@ App 由个人制作，和日本商工会议所没有关系。内容认真核对�
 
 **We do not collect any personal data.** There is no account, advertising, analytics or tracking. Study progress, favourites, notes and the exam date stay on your device and are never sent to us. Reminders are local notifications and are requested only if you turn them on. Payments are handled by Apple; we never see card details or your Apple Account. Delete your data with "清空学习记录" at the bottom of the "我的" tab, or by deleting the app.
 
-Lessons 1–3 and the glossary are free. The remaining lessons and the mock exams are a one-time purchase in each app, not a subscription. Tap "恢复购买" (Restore Purchases) on the purchase screen to restore it on another device with the same Apple Account.
+Lessons 1–3 and the glossary are free. The remaining lessons and the mock exams are a one-time purchase in each app, not a subscription. Through January 15, 2027 they can be unlocked for free by tapping "免费领取" (Get it free), and they stay unlocked after that date. "请牛丼老师吃牛丼" (treat the teacher to a beef bowl) is an optional tip and unlocks nothing. Tap "恢复购买" (Restore Purchases) on the purchase screen to restore it on another device with the same Apple Account.
 
 These apps are made by an individual developer and are not affiliated with the Japan Chamber of Commerce and Industry. Contact: [jirok1387@gmail.com](mailto:jirok1387@gmail.com)
